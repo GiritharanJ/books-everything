@@ -1,0 +1,5 @@
+.env
+*.log
+*.sql
+/vendor/
+/node_modules/
